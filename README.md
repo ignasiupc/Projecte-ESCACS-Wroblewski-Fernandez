@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="Informe_ESCACS_Wroblewski_Fernandez.pdf">Informe en PDF</a>
+  <a href="Informe_ESCACS_Wroblewski_Fernandez.pdf">Informe en PDF</a> |
+  <a href="Presentacion_ESCACS_Wroblewski_Fernandez.pdf">Presentación en PDF</a>
 </p>
 
 > [!IMPORTANT]
