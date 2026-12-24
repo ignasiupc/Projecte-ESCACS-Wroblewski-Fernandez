@@ -9,6 +9,16 @@
   <a href="Informe_ESCACS_Wroblewski_Fernandez.pdf">Informe en PDF</a>
 </p>
 
+> [!IMPORTANT]
+> **Cómo ver los notebooks**
+>
+> Algunos notebooks pesan demasiado para el visor web de GitHub y puede que no se muestren. Para verlos hay que descargar el repositorio (**Code → Download ZIP** o `git clone`) y abrirlos de una de estas formas:
+>
+> - **En local**, con Jupyter o con un editor compatible, como VS Code.
+> - **En Google Colab**, con una cuenta de Google, desde **Archivo → Subir cuaderno**.
+>
+> Los notebooks están pensados solo para consulta. Se entregan ya ejecutados y conservan las salidas de cada celda. No se pueden volver a ejecutar tal como están, porque necesitan la base de datos de imágenes, que no está incluida en el repositorio.
+
 ---
 
 ## 1. Qué hace el sistema
